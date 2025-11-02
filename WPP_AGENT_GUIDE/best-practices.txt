@@ -1,0 +1,15 @@
+This is a personal notes for Human Developers. Agents doesn't need to follow any of these.
+
+- Unlike best practices of Windsurf and Copilot, it's a challenge looking for best practices for making the actual code repositories agent-ready considering that who knows what agent people will use.
+- But README.md is the agent's main entry point of repositories.
+- Mostly, the guides online showing how to make a repository agent-ready are mostly showing already existing projects. I will mention more on that later.
+
+- I also made strategies and best practices based on my experience.
+
+- Separate files with rules that is framework specific. For example, a Next TS project doesn't need to see the folder structure of a Python Fast API project and doing so would be more confusing, waste of time, and waste of precious tokens.
+- Use "if else" condition LLM can understand to detect project type and use the appropriate files.
+    - My issue with this if else condition is that I realized that my current task is not clear what kind of "repo" are we making agent-ready and making it look for package.json file that doesn't exist may break it.
+
+TODO - Probably separate files with dynamic or changing values like BUSINESS_REQUIREMENT.md so Developers can track it easier.
+
+- Unrelated to "Repo" level of research, but there's an update which added a button for Windsurf where I can customize Rules, Memories, and Workflows
